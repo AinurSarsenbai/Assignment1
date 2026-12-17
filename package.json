@@ -1,0 +1,12 @@
+{
+  "name": "assignment1-sarsenbai",
+  "version": "1.0.0",
+  "description": "Assignment 1 Node.js REST API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Zhansaya Sarsenbai",
+  "dependencies": {}
+}
